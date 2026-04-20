@@ -1,0 +1,5 @@
+We are looking for an AI Engineer to build production-grade machine learning and NLP solutions.
+Required skills: Python, Flask or FastAPI, Transformers, PyTorch, AWS, Docker, REST API,
+prompt engineering, retrieval augmented generation, deployment, and evaluation.
+Responsibilities include building scalable AI pipelines, optimizing inference, integrating APIs,
+and collaborating with product teams to launch intelligent applications.

@@ -1,0 +1,12 @@
+Aditi Verma
+aditi.verma@example.com
++91 9123456789
+Objective
+Frontend developer candidate passionate about accessible UI and modern web experiences.
+Technical Skills
+JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind, Figma, Accessibility, Testing
+Projects
+- Built a responsive e-commerce dashboard with real-time analytics
+- Improved Lighthouse performance score from 72 to 93
+Education
+B.E in Information Technology

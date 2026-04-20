@@ -1,0 +1,18 @@
+Rohit Sharma
+rohit.sharma@example.com
++91 9876543210
+Summary
+AI-focused full stack developer with internship and academic project experience in resume parsing,
+web applications, and machine learning workflows.
+Skills
+Python, Flask, React, Node.js, MongoDB, SQL, NLP, Transformers, Docker, Git, AWS, REST API
+Experience
+- Built an AI resume analyzer using NLP and keyword matching for 1000+ records
+- Developed a college placement portal with recruiter dashboard and role-based access control
+- Improved response accuracy by 32% in an academic chatbot project
+Projects
+- Smart ATS resume scoring engine with PDF parsing and analytics
+- Job-role recommendation system using skill-taxonomy mapping
+Education
+B.Tech in Computer Science Engineering
+CGPA: 8.7
